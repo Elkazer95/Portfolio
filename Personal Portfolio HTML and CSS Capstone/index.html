@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+  </head>
+
+  <body>
+
+    <!-- ── NAVBAR ── -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+
+        <a class="navbar-brand">Portfolio</a>
+
+        <!-- Desktop links (hidden below lg) -->
+        <ul class="navbar-nav ms-auto d-none d-lg-flex">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">My Background</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+
+        <!-- Mobile dropdown (hidden above lg) -->
+        <div class="ms-auto d-lg-none">
+          <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Menu
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end rounded-3 mt-2">
+              <li><a class="dropdown-item" href="#">Home</a></li>
+              <li><a class="dropdown-item" href="#">About</a></li>
+              <li><a class="dropdown-item" href="#">Skills</a></li>
+              <li><a class="dropdown-item" href="#">My Background</a></li>
+              <li><a class="dropdown-item" href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+    <!-- ── END NAVBAR ── -->
+
+
+    <!-- ── HERO SECTION ── -->
+    <div class="container-main">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6">
+          <h2>Welcome!</h2>
+          <h2>My name is,</h2>
+          <h1>Tristan Simonds</h1>
+          <h3>A Future <span class="blue-text">Software Developer!</span></h3>
+        </div>
+
+        <div class="col-lg-6">
+          <img src="images\493048923_29980351104885568_800580086341213567_n.jpg" class="profile-img img-fluid" width="350">
+        </div>
+
+      </div>
+    </div>
+    <!-- ── END HERO SECTION ── -->
+
+
+    <!-- ── SOCIAL SECTION ── -->
+    <div class="container-social">
+      <h3 class="follow-heading">Follow My Journey</h3>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/YOUR-USERNAME" target="_blank" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.github.com/YOUR-USERNAME" target="_blank" class="social-icon"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+    <!-- ── END SOCIAL SECTION ── -->
+
+    <div class="container-aboutMe">
+        <h3>About me</h3>
+        <p>Hello! My name is Tristan. I am a career transitioning individual that has always had an interest in computers. While my computer knowledge primarily stems from video games, I always wondered how everything worked when it came to technology. After trying to self-teach myself how to code, I decided to make it a career and spent my efforts by enrolling into a coding bootcamp with the addition of studying UX/UI Design at my local university. My skills are always improving and I cannot wait to prove what I have learned throughout this long journey. </p>
+    </div>
+
+    <div class="container-skills">
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>Foundational HTML Skills</li>
+        <li>Foundational CSS Skills</li>
+        <li>User Research</li>
+        <li>Wireframing</li>
+        <li>High-Fidelity Prototyping</li>
+        <li>Visual Design Principles</li>
+        <li>Information Architecture</li>
+        <li>Usability Testing</li>
+        <li>Interaction Design</li>
+      </ul>
+    </div>
+
+    <div class="container-myBackground">
+      <h3>My Background</h3>
+      <ul class="myBackground-list">
+        <li>Student at Altcademy (FullStack Program)</li>
+        <li>Student at Western Governors University (UX/UI Designer Bachelors)</li>
+        <li>Bachelor's in English Education with ESL Certification</li>
+        <li>Ex-Professional Athlete (USATKD)</li>
+      </ul>
+      <h4><u>My Work Samples</u></h4>
+
+      <div class="row g-4 project-row">
+        <div class="col">
+          <div class="project-card">
+            <a href="#">
+              <img src="images\team-nocoloco-YRUj8BENrVQ-unsplash.jpg" alt="Project 1" class="project-img">
+            </a>
+            <p class="project-caption">Company Sales Website</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="project-card">
+            <a href="#">
+              <img src="images\team-nocoloco-Yt9wUh3ZB3Q-unsplash.jpg" alt="Project 2" class="project-img">
+            </a>
+            <p class="project-caption">Growth Suite Website</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="project-card">
+            <a href="#">
+              <img src="images\team-nocoloco-S3gwtkdO9NI-unsplash.jpg" alt="Project 3" class="project-img">
+            </a>
+            <p class="project-caption">Marketplace Website</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-contact">
+      <h3>Contact me</h3>
+      <div class="row">
+        <ul>
+          <li>Text: +1(999)9999</li>
+          <li>Email: iamsupercool@coolguy.com</li>
+          <li>Don't Forget to Check out My Social Media Links Above!</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="#" class="footer-link">© 2026 Tristan Simonds</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Service</a>
+      </div>
+      <div class="footer-brand">
+        <span class="footer-brand-text">Altcademy Fullstack Program</span>
+        <a href="#">
+          <img src="images\original.png" class="footer-img">
+        </a>
+      </div>
+    </footer>
+    <!-- ── END FOOTER ── -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  </body>
+
+</html>
